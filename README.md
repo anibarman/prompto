@@ -122,26 +122,6 @@ flowchart LR
 <!-- Collapsible Quick Start (Minimal Text) -->
 <div id="-quick-start">
 
-## 🚀 Quick Start
-
-> [!TIP]
-> Press <kbd>Ctrl</kbd> + <kbd>K</kbd> anywhere inside Prompto to launch the Command Palette.
-
-<details>
-<summary><b>⚡ Click to expand 3-step setup</b></summary>
-
-```bash
-# 1. Clone
-git clone https://github.com/yourusername/prompto.git && cd prompto
-
-# 2. Install
-npm install
-
-# 3. Launch
-npm run dev
-```
-
-</details>
 
 </div>
 
