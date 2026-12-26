@@ -116,18 +116,3 @@ flowchart LR
 </a>
 
 </div>
-
----
-
-<!-- Collapsible Quick Start (Minimal Text) -->
-<div id="-quick-start">
-
-
-</div>
-
----
-
-<!-- Growth & Community Visuals -->
-<div align="center" id="-community">
-
-</div>
