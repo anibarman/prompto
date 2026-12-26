@@ -150,21 +150,4 @@ npm run dev
 <!-- Growth & Community Visuals -->
 <div align="center" id="-community">
 
-## 📈 Growth & Contributors
-
-<a href="https://star-history.com/#yourusername/prompto&Date">
-  <img src="https://api.star-history.com/svg?repos=yourusername/prompto&type=Date&theme=dark" alt="Star History Chart" width="80%" />
-</a>
-
-<br /><br />
-
-<a href="https://github.com/yourusername/prompto/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=yourusername/prompto" alt="Contributors" />
-</a>
-
-<br /><br />
-
-<!-- Footer Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Star%20Prompto%20Today!&fontSize=24&fontColor=fff&animation=twinkling&fontAlignY=65" width="100%" />
-
 </div>
