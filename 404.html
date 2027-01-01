@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-app="prompto">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#07090c" />
+  <title>404 — prompto</title>
+  <link rel="icon" type="image/svg+xml" href="/Prompto/assets/favicon.svg" />
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; width: 100%; min-height: 100dvh;
+      background: radial-gradient(circle at 58% 38%, #202838 0%, #10141c 56%, #07090c 100%);
+      color: #f8fafc;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex; align-items: center; justify-content: center; padding: 24px;
+    }
+    .card {
+      width: 100%; max-width: 460px; padding: 32px 28px; border-radius: 24px;
+      background: rgba(16, 19, 25, 0.72); border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(22px) saturate(150%); -webkit-backdrop-filter: blur(22px) saturate(150%);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      text-align: center;
+    }
+    .logo { width: 56px; height: 56px; margin: 0 auto 14px; display: block; }
+    .code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      color: #7dd3fc; margin-bottom: 8px;
+    }
+    h1 { margin: 0 0 10px; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+    p { margin: 0 0 24px; font-size: 14px; line-height: 1.55; color: #cbd5e1; }
+    .cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 11px 22px; border-radius: 9999px; background: #ffffff; color: #0f172a;
+      font-weight: 600; font-size: 14px; text-decoration: none;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+      transition: transform 0.18s ease, background-color 0.18s ease;
+    }
+    .cta:hover { background: #e2e8f0; transform: translateY(-1px); }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true">
+      <rect width="64" height="64" rx="16" fill="#07090c" stroke="rgba(255,255,255,0.14)" stroke-width="2" />
+      <circle cx="32" cy="32" r="20" fill="none" stroke="#38bdf8" stroke-width="4" />
+      <circle cx="32" cy="32" r="7" fill="#f8fafc" />
+    </svg>
+    <div class="code">Error 404 · Page Not Found</div>
+    <h1>Route Outside the Studio</h1>
+    <p>The page you requested does not exist on this GitHub Pages deployment. Jump straight back into the live 3D workspace.</p>
+    <a class="cta" href="/Prompto/">Return to prompto Studio →</a>
+  </main>
+</body>
+</html>
